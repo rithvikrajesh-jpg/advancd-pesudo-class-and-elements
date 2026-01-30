@@ -1,0 +1,26 @@
+a:hover{
+    color: salmon;
+}
+
+div:not(.59){
+   border: 2px dashed chocolate
+
+}
+
+div:nth-child(3){
+    background-color: lightblue;
+}
+
+.decorated::before {
+    content: A dinosaur toy with piano keys for teeth who was deemed a failure for his increased aggression and low intelligence;
+    color: cadetblue;
+}
+
+.decorated::after {
+    content: Set at a sister location of Freddy Fazbear's Pizzeria called Circus Baby's Entertainment and Rental, players control a new employee who must perform maintenance work while defending themselves from a set of murderous animatronics The gameplay in Sister Location differs significantly from the previous Five Nights at Freddy;
+}
+
+p::first-line {
+    font-size: 100%;
+    color: brown
+}
